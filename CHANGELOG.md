@@ -1,3 +1,9 @@
+## [5.1.2](https://github.com/YanYuanFE/react-native-signature-canvas/compare/v5.1.1...v5.1.2) (2026-12-01)
+
+### Bug Fixes
+
+* repaint background after resizing an empty canvas ([#453](https://github.com/YanYuanFE/react-native-signature-canvas/issues/453)) ([a9a35f5](https://github.com/YanYuanFE/react-native-signature-canvas/commit/a9a35f5de4c5254690b76ee32c874c0726e328f8))
+
 ## [5.1.1](https://github.com/YanYuanFE/react-native-signature-canvas/compare/v5.1.0...v5.1.1) (2026-08-06)
 
 ### Bug Fixes
