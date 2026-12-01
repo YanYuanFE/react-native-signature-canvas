@@ -37,11 +37,16 @@ export default `
         canvas.height = height * ratio;
         context.scale(ratio, ratio);
 
-        // Restore signature content
+        // Restore signature content. Resizing leaves the canvas transparent, so
+        // an empty pad must be cleared to repaint backgroundColor; otherwise the
+        // exported image has a transparent background (black once saved as JPEG).
         if (hasDrawnContent) {
             signaturePad.fromData(imgData);
-        } else if (dataURL) {
-            signaturePad.fromDataURL(dataURL);
+        } else {
+            signaturePad.clear();
+            if (dataURL) {
+                signaturePad.fromDataURL(dataURL);
+            }
         }
     }
 
